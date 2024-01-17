@@ -23,7 +23,8 @@
 ***
 
 ### 1. Sistema operativo Android
-
+![AndroidParte1](https://raw.githubusercontent.com/FundComputacionles-P-Oct23-Feb24/trabajoclases-06-2bim-CarlosValladares215/main/Imagenes%20wiki/AndroidParte1.png)
+![AndroidParte2](https://raw.githubusercontent.com/FundComputacionles-P-Oct23-Feb24/trabajoclases-06-2bim-CarlosValladares215/main/Imagenes%20wiki/AndroidParte2.png)
 ### 2. Sistema operativo iOS
 
 ### 3. Sistema operativo Windows Phone
