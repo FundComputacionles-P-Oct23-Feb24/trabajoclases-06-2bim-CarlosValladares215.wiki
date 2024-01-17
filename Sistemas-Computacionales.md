@@ -5,5 +5,5 @@
 ![CuadroSinoptico_Debian](https://raw.githubusercontent.com/FundComputacionles-P-Oct23-Feb24/trabajoclases-06-2bim-CarlosValladares215/main/Imagenes%20wiki/Devian_GNU_LINUX.png)
 
 ## 3. Cuadro sinóptico sobre las versiones de la distribución de GNU/Linux Ubuntu.
-
+![Ubuntu_Linux](https://raw.githubusercontent.com/FundComputacionles-P-Oct23-Feb24/trabajoclases-06-2bim-CarlosValladares215/main/Imagenes%20wiki/Ubuntu_Distribucion.jpg)
 ## 4. Cuadro sinóptico sobre las versiones de la distribución de MacOs.
