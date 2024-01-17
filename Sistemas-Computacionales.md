@@ -2,6 +2,7 @@
 ## 1. Cuadro sinóptico sobre las versiones de Windows a lo largo de la historia.
 
 ## 2. Cuadro sinóptico sobre las versiones de la distribución de GNU/Linux Debian.
+![CuadroSinoptico_Debian](https://raw.githubusercontent.com/FundComputacionles-P-Oct23-Feb24/trabajoclases-06-2bim-CarlosValladares215/main/Imagenes%20wiki/Devian_GNU_LINUX.png)
 
 ## 3. Cuadro sinóptico sobre las versiones de la distribución de GNU/Linux Ubuntu.
 
