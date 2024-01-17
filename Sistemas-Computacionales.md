@@ -28,3 +28,4 @@
 ### 2. Sistema operativo iOS
 ![iOS_Versiones](https://raw.githubusercontent.com/FundComputacionles-P-Oct23-Feb24/trabajoclases-06-2bim-CarlosValladares215/main/Imagenes%20wiki/iOSCuadro.jpg)
 ### 3. Sistema operativo Windows Phone
+![WindowsPhone](https://raw.githubusercontent.com/FundComputacionles-P-Oct23-Feb24/trabajoclases-06-2bim-CarlosValladares215/main/Imagenes%20wiki/windowsPhone.jpg)
